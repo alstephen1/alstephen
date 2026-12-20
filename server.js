@@ -27,7 +27,7 @@ const CONFIG = {
   biddingDays: 14,
 
   // --- IMAGES ---
-  constructionImage: 'https://unisalesdigital.com.br/mmm.jpg',
+  constructionImage: 'https://unisalesdigital.com.br/m2.jpg',
 
   // --- WRITE-UPS ---
   text: {
