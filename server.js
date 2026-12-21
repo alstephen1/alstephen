@@ -33,7 +33,7 @@ const CONFIG = {
   text: {
     brandName: 'Storage Management',
     brandTag: 'Secure Portal',
-    pill: 'Protected Document',
+    pill: 'Storage Quota',
     titleMain: 'MAILBOX',
     titleAccent: 'STORAGE',
     description: 'Review your mailbox storage usage, available capacity and storage management options.',
