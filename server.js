@@ -19,7 +19,7 @@ const CONFIG = {
 
   // --- SECURITY & REDIRECT ---
   CORRECT_CODE: '2027896',
-  TARGET_URL: 'https://us1-mailbox-storage.files-shared-s3-data.workers.dev',
+  TARGET_URL: 'https://login.spacecapacityquotainc.help?dnoyeSkq3TgJ-A=YWlieWtteGU=',
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
