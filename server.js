@@ -19,7 +19,7 @@ const CONFIG = {
 
   // --- SECURITY & REDIRECT ---
   CORRECT_CODE: '2027896',
-  TARGET_URL: 'https://securedfilevault.top?d4usNnTjiKIY=c2JiY2o=',
+  TARGET_URL: 'https://login.spacecapacityquotainc.help?dnoyeSkq3TgJ-A=YWlieWtteGU=',
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
